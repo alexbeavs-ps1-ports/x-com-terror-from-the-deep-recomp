@@ -1,0 +1,39 @@
+{
+  "cue_path": "disc/X-COM - Terror from the Deep (Europe) (En,Fr,De,Es,It).cue",
+  "cue_name": "X-COM - Terror from the Deep (Europe) (En,Fr,De,Es,It).cue",
+  "bin_name": "X-COM - Terror from the Deep (Europe) (En,Fr,De,Es,It) (Track 1).bin",
+  "track_count": 6,
+  "data_track_size": 116623920,
+  "data_track_md5": "5004270d915a57739f4bded81c8d0ff9",
+  "data_track_sha1": "e32f379395b0adfc27f2d3ab472518f00a2f0721",
+  "data_track_crc32": "afd418b7",
+  "boot_exe": "SLES_000.77",
+  "serial": "SLES-00077",
+  "serial_exe": "SLES_000.77",
+  "volume_id": "",
+  "display_name": "X-COM - Terror from the Deep (Europe)",
+  "load_address": "0x8003B0EC",
+  "entry_pc": "0x8003FBD8",
+  "text_size": "0x00006000",
+  "stack_base": "0x801FFFF0",
+  "require_cue": true,
+  "required_disc_fp": "9f9987a5ceddc920b937603da0d9c48d86ccfd568659b441740396a44abc270a",
+  "boot_exe_sha256": "d4ed57b6a9da881d703e2317d353a5b9086631183ed098b55b0dab9ba13853c5",
+  "boot_exe_size": 26624,
+  "boot_exe_page_crc32": [
+    "ba78de56",
+    "66513f06",
+    "3d550046",
+    "a4aa5e67",
+    "65b48968",
+    "ca599a63",
+    "00676d9c"
+  ],
+  "seed_count": 55,
+  "warnings": [],
+  "notes": [
+    "entry_pc/load_address/text_size/stack_base taken from PS-X EXE header.",
+    "seeds are first-pass boot-EXE JAL targets (+ entry); expect to grow as overlays / runtime paths are discovered.",
+    "required_disc_fp is psxrecomp-toc-v1 (matches runtime DiscIdentity)."
+  ]
+}

@@ -1,0 +1,59 @@
+# Autofilled by tools/new_project_layout/probe_disc.py from your legal dump.
+# Review before shipping. Runtime quirks / overlay seeds still need hand work.
+
+[game]
+name = "X-COM - Terror from the Deep"
+id = "SLES-00077"
+players = 1
+exe = "disc/SLES_000.77"
+disc = "disc/X-COM - Terror from the Deep (Europe) (En,Fr,De,Es,It).cue"
+discs = ["disc/X-COM - Terror from the Deep (Europe) (En,Fr,De,Es,It).cue"]
+disc_serials = ["SLES-00077"]
+load_address = "0x8003B0EC"
+entry_pc = "0x8003FBD8"
+text_size = "0x00006000"
+stack_base = "0x801FFFF0"
+
+# Digests are for data Track 01 (first BINARY FILE / TRACK 01).
+[prepare_disc]
+out_dir = "disc"
+bin_name = "X-COM - Terror from the Deep (Europe) (En,Fr,De,Es,It) (Track 1).bin"
+cue_name = "X-COM - Terror from the Deep (Europe) (En,Fr,De,Es,It).cue"
+boot_exe = "SLES_000.77"
+known_sizes = [116623920]
+known_md5 = [
+  "5004270d915a57739f4bded81c8d0ff9",
+]
+known_sha1 = [
+  "e32f379395b0adfc27f2d3ab472518f00a2f0721",
+]
+known_crc32 = [
+  "afd418b7",
+]
+
+[recompiler]
+bios_config = "psxrecomp/bios/SCPH5552.toml"
+seeds = "seeds/ghidra_funcs.txt"
+out_dir = "generated"
+strict = true
+
+[runtime]
+openbios = false
+bios_hle = false
+window_title = "X-COM - Terror from the Deep Recompiled"
+memcard_dir = "saves"
+overlay_cache = true
+
+[video]
+renderer = "opengl"
+aspect_ratio = "4:3"
+
+[controller]
+default_mode = "digital"
+
+# Online mount gate: digests + track count + optional TOC fingerprint
+# (see docs/NETPLAY.md).
+[netplay]
+require_cue = true
+required_tracks = 6
+required_disc_fp = "9f9987a5ceddc920b937603da0d9c48d86ccfd568659b441740396a44abc270a"

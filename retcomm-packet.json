@@ -1,0 +1,98 @@
+{
+  "format_version": 1,
+  "id": "x-com-terror-from-the-deep-psx",
+  "name": "X-COM - Terror from the Deep",
+  "kind": "recomp",
+  "platform": "psx",
+  "source_repo": "x-com-terror-from-the-deep-recomp",
+  "rom_identity": {
+    "crc32": [
+      "afd418b7"
+    ],
+    "md5": [
+      "5004270d915a57739f4bded81c8d0ff9"
+    ],
+    "sha1": [
+      "e32f379395b0adfc27f2d3ab472518f00a2f0721"
+    ],
+    "disc_serials": [
+      "SLES-00077"
+    ],
+    "sizes": [
+      116623920
+    ],
+    "filenames": [
+      "X-COM - Terror from the Deep (Europe) (En,Fr,De,Es,It).cue",
+      "X-COM - Terror from the Deep (Europe) (En,Fr,De,Es,It) (Track 1).bin"
+    ],
+    "track_counts": [
+      6
+    ],
+    "disc_fps": [
+      "9f9987a5ceddc920b937603da0d9c48d86ccfd568659b441740396a44abc270a"
+    ],
+    "require_cue": true
+  },
+  "rom_extensions": [
+    ".cue",
+    ".bin",
+    ".chd"
+  ],
+  "bios_identity": {
+    "required": true,
+    "name": "SCPH5552.BIN",
+    "profile": "SCPH5552",
+    "crc32": [
+      "d786f0b9"
+    ],
+    "md5": [
+      "32736f17079d0b2b7024407c39bd3050"
+    ],
+    "sha1": [
+      "f6bc2d1f5eb6593de7d089c425ac681d6fffd3f0"
+    ],
+    "sha256": [
+      "1faaa18fa820a0225e488d9f086296b8e6c46df739666093987ff7d8fd352c09"
+    ],
+    "sizes": [
+      524288
+    ],
+    "filenames": [
+      "SCPH5552.BIN"
+    ]
+  },
+  "release": {
+    "github": "alexbeavs-ps1-ports/x-com-terror-from-the-deep-recomp",
+    "allow_prerelease": false,
+    "asset_glob": {
+      "windows-x64": "x-com-terror-from-the-deep-*-windows-x64.zip",
+      "linux-x64": "x-com-terror-from-the-deep-*-linux-x64.zip",
+      "macos-arm64": "x-com-terror-from-the-deep-*-macos-arm64.zip",
+      "macos-x64": "x-com-terror-from-the-deep-*-macos-x64.zip"
+    }
+  },
+  "launch": {
+    "windows": "x_com_terror_from_the_deep.exe",
+    "linux": "x_com_terror_from_the_deep",
+    "macos": "x_com_terror_from_the_deep"
+  },
+  "build": {
+    "source": {
+      "github": "alexbeavs-ps1-ports/x-com-terror-from-the-deep-recomp",
+      "ref": ""
+    },
+    "toolchain": {
+      "id": "cmake-clang-v1",
+      "min_version": "1.0.14"
+    },
+    "generate": {
+      "engine": "psxrecomp",
+      "config": "game.toml"
+    },
+    "cmake": {
+      "build_dir": "build",
+      "target": "psx-runtime",
+      "config": "Release"
+    }
+  }
+}

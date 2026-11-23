@@ -1,0 +1,46 @@
+{
+  "format_version": 1,
+  "game": {
+    "name": "X-COM - Terror from the Deep",
+    "id": "SLES-00077",
+    "boot_exe": "SLES_000.77"
+  },
+  "marketing": {
+    "description": "",
+    "publisher": "",
+    "year": "",
+    "region": "Europe",
+    "players": 1
+  },
+  "rom_identity": {
+    "cue_name": "X-COM - Terror from the Deep (Europe) (En,Fr,De,Es,It).cue",
+    "bin_name": "X-COM - Terror from the Deep (Europe) (En,Fr,De,Es,It) (Track 1).bin",
+    "track_counts": [
+      6
+    ],
+    "require_cue": true,
+    "data_track": {
+      "size": 116623920,
+      "md5": "5004270d915a57739f4bded81c8d0ff9",
+      "sha1": "e32f379395b0adfc27f2d3ab472518f00a2f0721",
+      "crc32": "afd418b7"
+    },
+    "disc_fp": "9f9987a5ceddc920b937603da0d9c48d86ccfd568659b441740396a44abc270a"
+  },
+  "exe": {
+    "load_address": "0x8003B0EC",
+    "entry_pc": "0x8003FBD8",
+    "text_size": "0x00006000",
+    "stack_base": "0x801FFFF0"
+  },
+  "seeds": {
+    "count": 55,
+    "source": "boot_exe_jal"
+  },
+  "warnings": [],
+  "notes": [
+    "entry_pc/load_address/text_size/stack_base taken from PS-X EXE header.",
+    "seeds are first-pass boot-EXE JAL targets (+ entry); expect to grow as overlays / runtime paths are discovered.",
+    "required_disc_fp is psxrecomp-toc-v1 (matches runtime DiscIdentity)."
+  ]
+}
